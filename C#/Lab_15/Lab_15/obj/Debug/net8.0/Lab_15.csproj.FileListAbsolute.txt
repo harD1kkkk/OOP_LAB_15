@@ -1,0 +1,14 @@
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\bin\Debug\net8.0\Lab_15.exe
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\bin\Debug\net8.0\Lab_15.deps.json
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\bin\Debug\net8.0\Lab_15.runtimeconfig.json
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\bin\Debug\net8.0\Lab_15.dll
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\bin\Debug\net8.0\Lab_15.pdb
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.GeneratedMSBuildEditorConfig.editorconfig
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.AssemblyInfoInputs.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.AssemblyInfo.cs
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.csproj.CoreCompileInputs.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.dll
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\refint\Lab_15.dll
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.pdb
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\Lab_15.genruntimeconfig.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_15\Lab_15\obj\Debug\net8.0\ref\Lab_15.dll
